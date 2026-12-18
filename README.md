@@ -12,7 +12,7 @@ desktop and hides icons — sweep them under it, then put them back.</em>
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License" /></a>
   <a href="https://github.com/ArtemKx1/Desk-Rug-for-MacOS/raw/main/DeskRug.dmg"><img src="https://img.shields.io/badge/Download-DeskRug.dmg-2ea44f?logo=apple&logoColor=white" alt="Download DeskRug.dmg" /></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-blue" alt="Version 1.0.0" />
+  <img src="https://img.shields.io/badge/version-1.1.2-blue" alt="Version 1.1.2" />
   <img src="https://img.shields.io/badge/macOS-14.0%2B-black?logo=apple" alt="macOS 14.0 or newer" />
 </p>
 
@@ -38,16 +38,18 @@ desktop and hides icons — sweep them under it, then put them back.</em>
 
 ## Download
 
-**[⬇︎ Download `DeskRug.dmg` (v1.0.0)](https://github.com/ArtemKx1/Desk-Rug-for-MacOS/raw/main/DeskRug.dmg)** — universal (Apple silicon + Intel), ~54 MB.
+**[⬇︎ Download `DeskRug.dmg` (v1.1.2)](https://github.com/ArtemKx1/Desk-Rug-for-MacOS/raw/main/DeskRug.dmg)** — universal (Apple silicon + Intel), ~56 MB.
 
 SHA-256:
 
 ```
-6a9e8c3256e13683b846ea95d031bf59f6ffb0637e18dc559f68720659c7068f
+45c7b340374db06195214181134e441d8a0f2a0ea1a1088c8e7fafdb7042f47c
 ```
 
 ### Previous versions
 
+- [v1.1.1](https://github.com/ArtemKx1/Desk-Rug-for-MacOS/raw/main/DeskRug-1.1.1.dmg) — SHA-256 `978174c2ac81802ed2b062ab9f14079cbe5865c2622cd4199a011dc6863947dd`
+- [v1.0.0](https://github.com/ArtemKx1/Desk-Rug-for-MacOS/raw/main/DeskRug-1.0.0.dmg) — SHA-256 `6a9e8c3256e13683b846ea95d031bf59f6ffb0637e18dc559f68720659c7068f`
 - [v0.9.0](https://github.com/ArtemKx1/Desk-Rug-for-MacOS/raw/main/DeskRug-0.9.0.dmg) — SHA-256 `724ddb39ba93addf267ed6ad8f852bc07956e55fbb31535327239556a9edc33d`
 
 > This repository distributes the built installer only. **The application source is private.**
